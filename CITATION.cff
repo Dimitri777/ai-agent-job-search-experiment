@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you reference this experiment, please cite it as below."
+title: "How I Searched for a Job with an AI Agent"
+type: dataset
+authors:
+  - family-names: "Golubev"
+    given-names: "Dmitry"
+date-released: 2026-12-17
+url: "https://github.com/Dimitri777/ai-agent-job-search-experiment"
+license: MIT
+abstract: >-
+  A documented experiment in delegating a senior-level job search to an AI
+  agent under human control: criteria fixed before search, tailored resumes
+  and cover letters without invented experience, full application logging,
+  and honest reporting of platform limits. Round 1 (information security,
+  15 December 2026): 5 applications submitted via hh.ru. Round 2 (QA,
+  17 December 2026): 10 vacancies selected, Telegram delivery blocked by an
+  anti-spam restriction (0 of 10 delivered), email Plan B to 7 companies
+  scheduled for 18 December 2026.
+keywords:
+  - ai-agent
+  - job-search
+  - experiment
+  - qa
+  - information-security
+  - human-in-the-loop
